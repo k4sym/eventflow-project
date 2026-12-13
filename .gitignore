@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local data and secrets
+*.sqlite3
+.env
+backend/staticfiles/
+
+# Large originals of the generated photos (the site uses the compressed copies)
+eventflow/img/raw/
+
+# Build artifacts and tool settings
+*.zip
+.claude/

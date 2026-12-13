@@ -1,0 +1,136 @@
+Результаты автоматических тестов EventFlow
+Дата прогона: 2026-12-11 22:58 (Asia/Almaty), Python 3.12.10, Django 6.1.3, SQLite
+
+=== backend: python manage.py test events ===
+Found 106 test(s).
+  Applying sessions.0001_initial...test_login_logout (events.tests.test_auth.AuthTests.test_login_logout) ... C:\Users\ersainja\AppData\Local\Programs\Python\Python312\Lib\site-packages\django\core\handlers\base.py:63: UserWarning: No directory at: C:\Users\ersainja\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\530ab0dc-0513-412e-a22d-7459c5109eb1\ae677bed-4e19-47b2-b2c6-4978e64962dc\scratch-2026-12-06-ebe2ac\backend\staticfiles\
+ok
+test_register_logs_in_and_hashes_password (events.tests.test_auth.AuthTests.test_register_logs_in_and_hashes_password) ... ok
+test_register_validation (events.tests.test_auth.AuthTests.test_register_validation) ... ok
+test_login_requires_csrf (events.tests.test_auth.CsrfTests.test_login_requires_csrf) ... ok
+test_session_purchase_requires_csrf (events.tests.test_auth.CsrfTests.test_session_purchase_requires_csrf) ... ok
+test_csrf_errors_are_json (events.tests.test_course.ErrorFormatTests.test_csrf_errors_are_json) ... ok
+test_login_error_and_method (events.tests.test_course.ErrorFormatTests.test_login_error_and_method) ... ok
+test_not_found_and_permission (events.tests.test_course.ErrorFormatTests.test_not_found_and_permission) ... ok
+test_sold_out_keeps_extras (events.tests.test_course.ErrorFormatTests.test_sold_out_keeps_extras) ... ok
+test_unknown_address_is_json (events.tests.test_course.ErrorFormatTests.test_unknown_address_is_json) ... ok
+test_validation_error_shape (events.tests.test_course.ErrorFormatTests.test_validation_error_shape) ... ok
+test_invalid_and_expired_token_401 (events.tests.test_course.JwtTests.test_invalid_and_expired_token_401) ... C:\Users\ersainja\AppData\Local\Programs\Python\Python312\Lib\site-packages\jwt\api_jwt.py:149: InsecureKeyLengthWarning: The HMAC key is 22 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+ok
+test_jwt_writes_need_no_csrf (events.tests.test_course.JwtTests.test_jwt_writes_need_no_csrf) ... ok
+test_no_token_401_with_challenge (events.tests.test_course.JwtTests.test_no_token_401_with_challenge) ... ok
+test_obtain_and_use_token (events.tests.test_course.JwtTests.test_obtain_and_use_token) ... ok
+test_refresh_and_verify (events.tests.test_course.JwtTests.test_refresh_and_verify) ... ok
+test_username_case_ignored (events.tests.test_course.JwtTests.test_username_case_ignored) ... ok
+test_write_without_token_401 (events.tests.test_course.JwtTests.test_write_without_token_401) ... ok
+test_wrong_password_401 (events.tests.test_course.JwtTests.test_wrong_password_401) ... ok
+test_bad_values (events.tests.test_course.ListingTests.test_bad_values) ... ok
+test_combined_filters (events.tests.test_course.ListingTests.test_combined_filters) ... ok
+test_five_per_page (events.tests.test_course.ListingTests.test_five_per_page) ... ok
+test_old_aliases (events.tests.test_course.ListingTests.test_old_aliases) ... ok
+test_ordering (events.tests.test_course.ListingTests.test_ordering) ... ok
+test_organizer_filter (events.tests.test_course.ListingTests.test_organizer_filter) ... ok
+test_pages_do_not_overlap (events.tests.test_course.ListingTests.test_pages_do_not_overlap) ... ok
+test_price_range (events.tests.test_course.ListingTests.test_price_range) ... ok
+test_past_event_still_reachable (events.tests.test_course.PutTests.test_past_event_still_reachable) ... ok
+test_put_cannot_drop_a_sold_tier (events.tests.test_course.PutTests.test_put_cannot_drop_a_sold_tier) ... ok
+test_put_replaces_event (events.tests.test_course.PutTests.test_put_replaces_event) ... ok
+test_put_requires_every_field (events.tests.test_course.PutTests.test_put_requires_every_field) ... ok
+test_put_unknown_404 (events.tests.test_course.PutTests.test_put_unknown_404) ... ok
+test_categories_list_is_plain (events.tests.test_course.RelatedTests.test_categories_list_is_plain) ... ok
+test_category_crud_and_validation (events.tests.test_course.RelatedTests.test_category_crud_and_validation) ... ok
+test_events_of_category (events.tests.test_course.RelatedTests.test_events_of_category) ... ok
+test_nested_category_and_bad_reference (events.tests.test_course.RelatedTests.test_nested_category_and_bad_reference) ... ok
+test_rename_category_updates_search (events.tests.test_course.RelatedTests.test_rename_category_updates_search) ... ok
+test_tiers_of_event (events.tests.test_course.RelatedTests.test_tiers_of_event) ... ok
+test_category_name_without_markup (events.tests.test_course.ReviewFixTests.test_category_name_without_markup) ... ok
+test_no_password_without_debug (events.tests.test_course.ReviewFixTests.test_no_password_without_debug) ... ok
+test_seed_if_empty_keeps_edits (events.tests.test_course.ReviewFixTests.test_seed_if_empty_keeps_edits) ... ok
+test_seed_leaves_real_accounts_alone (events.tests.test_course.ReviewFixTests.test_seed_leaves_real_accounts_alone) ... ok
+test_settings_refuse_to_start_without_key_or_debug (events.tests.test_course.ReviewFixTests.test_settings_refuse_to_start_without_key_or_debug) ... ok
+test_sqlite_ignores_postgres_name_and_parses_paths (events.tests.test_course.ReviewFixTests.test_sqlite_ignores_postgres_name_and_parses_paths) ... ok
+test_unknown_host_is_json_400 (events.tests.test_course.ReviewFixTests.test_unknown_host_is_json_400) ... ok
+test_only_staff_writes_categories (events.tests.test_course.RoleTests.test_only_staff_writes_categories) ... ok
+test_organizer_cannot_touch_foreign_events (events.tests.test_course.RoleTests.test_organizer_cannot_touch_foreign_events) ... ok
+test_register_roles (events.tests.test_course.RoleTests.test_register_roles) ... ok
+test_seed_users_and_roles (events.tests.test_course.RoleTests.test_seed_users_and_roles) ... ok
+test_staff_can_change_any_event (events.tests.test_course.RoleTests.test_staff_can_change_any_event) ... ok
+test_visitor_can_buy (events.tests.test_course.RoleTests.test_visitor_can_buy) ... ok
+test_visitor_cannot_publish_organizer_can (events.tests.test_course.RoleTests.test_visitor_cannot_publish_organizer_can) ... ok
+test_category_filter (events.tests.test_events.EventListTests.test_category_filter) ... ok
+test_detail_404 (events.tests.test_events.EventListTests.test_detail_404) ... ok
+test_free_filter (events.tests.test_events.EventListTests.test_free_filter) ... ok
+test_mine_flag (events.tests.test_events.EventListTests.test_mine_flag) ... ok
+test_past_hidden_by_default (events.tests.test_events.EventListTests.test_past_hidden_by_default) ... ok
+test_public_list_matches_frontend_shape (events.tests.test_events.EventListTests.test_public_list_matches_frontend_shape) ... ok
+test_search_is_case_insensitive_for_cyrillic (events.tests.test_events.EventListTests.test_search_is_case_insensitive_for_cyrillic) ... ok
+test_sorts (events.tests.test_events.EventListTests.test_sorts) ... ok
+test_weekend (events.tests.test_events.EventListTests.test_weekend) ... ok
+test_when_tomorrow (events.tests.test_events.EventListTests.test_when_tomorrow) ... ok
+test_anonymous_cannot_create (events.tests.test_events.EventWriteTests.test_anonymous_cannot_create) ... ok
+test_cannot_remove_tier_with_sales (events.tests.test_events.EventWriteTests.test_cannot_remove_tier_with_sales) ... ok
+test_capacity_cannot_drop_below_sold (events.tests.test_events.EventWriteTests.test_capacity_cannot_drop_below_sold) ... ok
+test_create_ignores_client_owned_fields (events.tests.test_events.EventWriteTests.test_create_ignores_client_owned_fields) ... ok
+test_create_validation (events.tests.test_events.EventWriteTests.test_create_validation) ... ok
+test_delete (events.tests.test_events.EventWriteTests.test_delete) ... ok
+test_only_organizer_can_edit_or_delete (events.tests.test_events.EventWriteTests.test_only_organizer_can_edit_or_delete) ... ok
+test_overnight_event (events.tests.test_events.EventWriteTests.test_overnight_event) ... ok
+test_anonymous_forbidden (events.tests.test_orders.MyTicketsTests.test_anonymous_forbidden) ... ok
+test_only_own_tickets (events.tests.test_orders.MyTicketsTests.test_only_own_tickets) ... ok
+test_anonymous_forbidden (events.tests.test_orders.PurchaseTests.test_anonymous_forbidden) ... ok
+test_db_constraint_blocks_oversell (events.tests.test_orders.PurchaseTests.test_db_constraint_blocks_oversell) ... ok
+test_ended_event (events.tests.test_orders.PurchaseTests.test_ended_event) ... ok
+test_exact_remaining_seats (events.tests.test_orders.PurchaseTests.test_exact_remaining_seats) ... ok
+test_free_event (events.tests.test_orders.PurchaseTests.test_free_event) ... ok
+test_holder_validated (events.tests.test_orders.PurchaseTests.test_holder_validated) ... ok
+test_invalid_items (events.tests.test_orders.PurchaseTests.test_invalid_items) ... ok
+test_invalid_quantities (events.tests.test_orders.PurchaseTests.test_invalid_quantities) ... ok
+test_overbooking_rejected_and_nothing_written (events.tests.test_orders.PurchaseTests.test_overbooking_rejected_and_nothing_written) ... ok
+test_purchase_decrements_left_and_uses_server_price (events.tests.test_orders.PurchaseTests.test_purchase_decrements_left_and_uses_server_price) ... ok
+test_second_item_failure_rolls_back_first (events.tests.test_orders.PurchaseTests.test_second_item_failure_rolls_back_first) ... ok
+test_sold_out_seed_tier (events.tests.test_orders.PurchaseTests.test_sold_out_seed_tier) ... ok
+test_unknown_event_404 (events.tests.test_orders.PurchaseTests.test_unknown_event_404) ... ok
+test_collection_runs_against_the_api (events.tests.test_postman.PostmanCollectionTests.test_collection_runs_against_the_api) ... ok
+test_environment_has_no_secrets (events.tests.test_postman.PostmanCollectionTests.test_environment_has_no_secrets) ... ok
+test_control_characters_stripped (events.tests.test_review_fixes.EventInputTests.test_control_characters_stripped) ... ok
+test_new_tier_never_reuses_a_deleted_code (events.tests.test_review_fixes.EventInputTests.test_new_tier_never_reuses_a_deleted_code) ... ok
+test_seconds_rejected (events.tests.test_review_fixes.EventInputTests.test_seconds_rejected) ... ok
+test_bad_key_rejected (events.tests.test_review_fixes.IdempotencyTests.test_bad_key_rejected) ... ok
+test_key_is_per_user (events.tests.test_review_fixes.IdempotencyTests.test_key_is_per_user) ... ok
+test_price_changed (events.tests.test_review_fixes.IdempotencyTests.test_price_changed) ... ok
+test_retry_with_same_key_returns_first_order (events.tests.test_review_fixes.IdempotencyTests.test_retry_with_same_key_returns_first_order) ... ok
+test_today_finished_events_stay_and_ids_fetch_past (events.tests.test_review_fixes.ListWindowTests.test_today_finished_events_stay_and_ids_fetch_past) ... ok
+test_login_ignores_username_case (events.tests.test_review_fixes.LoginCaseTests.test_login_ignores_username_case) ... ok
+test_forwarded_for_does_not_reset_login_limit (events.tests.test_review_fixes.ThrottleTests.test_forwarded_for_does_not_reset_login_limit) ... ok
+test_index_sets_csrf_cookie (events.tests.test_seed_frontend.FrontendTests.test_index_sets_csrf_cookie) ... ok
+test_static_files_and_traversal (events.tests.test_seed_frontend.FrontendTests.test_static_files_and_traversal) ... ok
+test_counts_dates_and_overnight (events.tests.test_seed_frontend.SeedTests.test_counts_dates_and_overnight) ... ok
+test_idempotent_and_keeps_purchases (events.tests.test_seed_frontend.SeedTests.test_idempotent_and_keeps_purchases) ... ok
+test_bad_config (events.tests.test_course.ConfigTests.test_bad_config) ... ok
+test_database_url (events.tests.test_course.ConfigTests.test_database_url) ... ok
+test_helpers (events.tests.test_course.ConfigTests.test_helpers) ... ok
+test_postgres_from_parts_has_no_sqlite_options (events.tests.test_course.ConfigTests.test_postgres_from_parts_has_no_sqlite_options) ... ok
+test_sqlite_by_default (events.tests.test_course.ConfigTests.test_sqlite_by_default) ... ok
+Ran 106 tests in 15.306s
+OK
+System check identified no issues (0 silenced).
+
+=== taskmanager: python manage.py test tasks ===
+Found 14 test(s).
+  Applying tasks.0002_task_priority...test_admin_list_search_filter (tasks.tests.AdminTests.test_admin_list_search_filter) ... ok
+test_admin_needs_login (tasks.tests.AdminTests.test_admin_needs_login) ... ok
+test_csrf_still_on_elsewhere (tasks.tests.RouteTests.test_csrf_still_on_elsewhere) ... ok
+test_echo_bad_json (tasks.tests.RouteTests.test_echo_bad_json) ... ok
+test_echo_only_post (tasks.tests.RouteTests.test_echo_only_post) ... ok
+test_echo_returns_body (tasks.tests.RouteTests.test_echo_returns_body) ... ok
+test_health (tasks.tests.RouteTests.test_health) ... ok
+test_index_and_about (tasks.tests.RouteTests.test_index_and_about) ... ok
+test_unknown_address_json (tasks.tests.RouteTests.test_unknown_address_json) ... ok
+test_detail_and_404 (tasks.tests.TaskApiTests.test_detail_and_404) ... ok
+test_list_and_filter (tasks.tests.TaskApiTests.test_list_and_filter) ... ok
+test_orm_crud (tasks.tests.TaskApiTests.test_orm_crud) ... ok
+test_seed_has_twelve (tasks.tests.TaskApiTests.test_seed_has_twelve) ... ok
+test_existing_tasks_survive (tasks.tests.PriorityMigrationTests.test_existing_tasks_survive) ... ok
+Ran 14 tests in 1.167s
+OK
+System check identified no issues (0 silenced).

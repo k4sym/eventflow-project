@@ -1,0 +1,13 @@
+.git
+**/.env
+.claude
+.venv
+venv
+**/__pycache__
+**/*.pyc
+**/*.sqlite3
+backend/staticfiles
+eventflow/img/raw
+taskmanager
+docs
+*.zip
